@@ -3,7 +3,7 @@ set -e
 
 echo "[+] Instalando dependencias"
 sudo apt update
-sudo apt install -y zsh curl ca-certificates fonts-powerline eza stow
+sudo apt install -y zsh curl ca-certificates fonts-powerline eza stow bat micro
 
 # Backup de .zshrc existente (por si ya hay uno real, no symlink)
 if [ -f "$HOME/.zshrc" ] && [ ! -L "$HOME/.zshrc" ]; then
