@@ -33,3 +33,6 @@ unset file
 export PATH="$HOME/go/bin:$PATH"
 export PATH="$HOME/scripts:$PATH"
 export PATH="/opt/mssql-tools18/bin:$PATH"
+
+# Created by `pipx` on 2026-06-10 14:34:09
+export PATH="$PATH:/home/luciano/.local/bin"
